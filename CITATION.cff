@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "Please cite the survey using the article reference below."
+title: "LLM Inference with On-Device NPUs: Hardware, Frameworks, and Optimization Techniques"
+authors:
+  - family-names: "Cai"
+    given-names: "Guanyu"
+  - family-names: "Dong"
+    given-names: "Zhe"
+  - family-names: "Tian"
+    given-names: "Ruiming"
+  - family-names: "Yang"
+    given-names: "Lang"
+  - family-names: "Yuan"
+    given-names: "Jinliang"
+  - family-names: "Li"
+    given-names: "Lingkun"
+  - family-names: "Wang"
+    given-names: "Jiliang"
+repository-code: "https://github.com/iot-book/Awesome-NPU-Inference-Survey"
+preferred-citation:
+  type: article
+  title: "LLM Inference with On-Device NPUs: Hardware, Frameworks, and Optimization Techniques"
+  authors:
+    - family-names: "Cai"
+      given-names: "Guanyu"
+    - family-names: "Dong"
+      given-names: "Zhe"
+    - family-names: "Tian"
+      given-names: "Ruiming"
+    - family-names: "Yang"
+      given-names: "Lang"
+    - family-names: "Yuan"
+      given-names: "Jinliang"
+    - family-names: "Li"
+      given-names: "Lingkun"
+    - family-names: "Wang"
+      given-names: "Jiliang"
+  journal: "Preprints"
+  publisher:
+    name: "Preprints"
+  year: 2026
+  month: 12
+  doi: "10.20944/preprints202612.2935.v1"
+  url: "https://doi.org/10.20944/preprints202612.2935.v1"

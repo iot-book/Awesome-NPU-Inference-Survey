@@ -1,0 +1,19 @@
+# Local README previews and manuscript-dependent generator
+/README.html
+/scripts/generate_readme.py
+__pycache__/
+*.py[cod]
+
+# Keep drafts, source bundles and other citation databases out of the public tree.
+*.tex
+*.zip
+*.pdf
+*.bib
+!/paper/preprints202612.2935.v1.pdf
+!/paper/citation.bib
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
